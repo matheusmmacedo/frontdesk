@@ -430,6 +430,10 @@
             "PLACEHOLDER": "Digite o endereço de e-mail",
             "DUPLICATE": "Esse endereço de e-mail já está sendo usado para outro contato."
           },
+          "IDENTIFIER": {
+            "PLACEHOLDER": "Código do cliente (Tenex)",
+            "DUPLICATE": "Esse código já está vinculado a outro contato."
+          },
           "PHONE_NUMBER": {
             "PLACEHOLDER": "Digite o número de telefone",
             "DUPLICATE": "Este número de telefone está em uso para outro contato."

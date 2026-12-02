@@ -43,6 +43,8 @@ const updateContact = async updatedData => {
         useAlert(t(`${i18nPrefix}.EMAIL_ADDRESS.DUPLICATE`));
       } else if (error.data.includes('phone_number')) {
         useAlert(t(`${i18nPrefix}.PHONE_NUMBER.DUPLICATE`));
+      } else if (error.data.includes('identifier')) {
+        useAlert(t(`${i18nPrefix}.IDENTIFIER.DUPLICATE`));
       }
     } else if (error instanceof ExceptionWithMessage) {
       useAlert(error.data);

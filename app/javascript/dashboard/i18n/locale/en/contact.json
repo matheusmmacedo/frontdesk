@@ -431,6 +431,10 @@
             "PLACEHOLDER": "Enter the email address",
             "DUPLICATE": "This email address is in use for another contact."
           },
+          "IDENTIFIER": {
+            "PLACEHOLDER": "Customer code (Tenex)",
+            "DUPLICATE": "This code is already linked to another contact."
+          },
           "PHONE_NUMBER": {
             "PLACEHOLDER": "Enter the phone number",
             "DUPLICATE": "This phone number is in use for another contact."

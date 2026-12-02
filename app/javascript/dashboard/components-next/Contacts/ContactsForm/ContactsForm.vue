@@ -33,6 +33,7 @@ const FORM_CONFIG = {
   FIRST_NAME: { field: 'firstName' },
   LAST_NAME: { field: 'lastName' },
   EMAIL_ADDRESS: { field: 'email' },
+  IDENTIFIER: { field: 'identifier' },
   PHONE_NUMBER: { field: 'phoneNumber' },
   CITY: { field: 'additionalAttributes.city' },
   COUNTRY: { field: 'additionalAttributes.countryCode' },
@@ -54,6 +55,7 @@ const defaultState = {
   id: 0,
   name: '',
   email: '',
+  identifier: '',
   firstName: '',
   lastName: '',
   phoneNumber: '',
@@ -95,6 +97,7 @@ const prepareStateBasedOnProps = () => {
     id,
     name = '',
     email: emailAddress,
+    identifier = '',
     phoneNumber,
     additionalAttributes = {},
   } = props.contactData || {};
@@ -118,6 +121,7 @@ const prepareStateBasedOnProps = () => {
     firstName,
     lastName,
     email: emailAddress,
+    identifier,
     phoneNumber,
     additionalAttributes: {
       description,
