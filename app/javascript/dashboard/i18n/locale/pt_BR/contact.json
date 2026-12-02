@@ -99,6 +99,12 @@
         "DUPLICATE": "Esse endereço de e-mail já está sendo usado para outro contato.",
         "ERROR": "Por favor, insira um endereço de e-mail válido."
       },
+      "IDENTIFIER": {
+        "PLACEHOLDER": "Código do cliente na Tenex",
+        "LABEL": "Código do cliente (Tenex)",
+        "HELP": "Preencha o código do cliente da Tenex para vincular este contato à cobrança.",
+        "DUPLICATE": "Esse código já está vinculado a outro contato."
+      },
       "PHONE_NUMBER": {
         "PLACEHOLDER": "Adicione o número de telefone do contato",
         "LABEL": "Número de Telefone",

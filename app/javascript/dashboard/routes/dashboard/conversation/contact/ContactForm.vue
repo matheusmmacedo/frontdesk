@@ -44,6 +44,7 @@ export default {
       description: '',
       email: '',
       name: '',
+      identifier: '',
       phoneNumber: '',
       activeDialCode: '',
       avatarFile: null,
@@ -163,6 +164,7 @@ export default {
 
       this.name = name || '';
       this.email = emailAddress || '';
+      this.identifier = this.contact.identifier || '';
       this.phoneNumber = phoneNumber || '';
       this.companyName = additionalAttributes.company_name || '';
       this.country = {
@@ -200,6 +202,7 @@ export default {
         id: this.contact.id,
         name: this.name,
         email: this.email,
+        identifier: this.identifier ? this.identifier.trim() : '',
         phone_number: this.setPhoneNumber,
         additional_attributes: {
           ...this.contact.additional_attributes,
@@ -252,6 +255,8 @@ export default {
             useAlert(this.$t('CONTACT_FORM.FORM.EMAIL_ADDRESS.DUPLICATE'));
           } else if (error.data.includes('phone_number')) {
             useAlert(this.$t('CONTACT_FORM.FORM.PHONE_NUMBER.DUPLICATE'));
+          } else if (error.data.includes('identifier')) {
+            useAlert(this.$t('CONTACT_FORM.FORM.IDENTIFIER.DUPLICATE'));
           }
         } else if (error instanceof ExceptionWithMessage) {
           useAlert(error.data);
@@ -326,6 +331,18 @@ export default {
           />
           <span v-if="v$.email.$error" class="message">
             {{ $t('CONTACT_FORM.FORM.EMAIL_ADDRESS.ERROR') }}
+          </span>
+        </label>
+
+        <label>
+          {{ $t('CONTACT_FORM.FORM.IDENTIFIER.LABEL') }}
+          <input
+            v-model="identifier"
+            type="text"
+            :placeholder="$t('CONTACT_FORM.FORM.IDENTIFIER.PLACEHOLDER')"
+          />
+          <span class="text-xs text-n-slate-11">
+            {{ $t('CONTACT_FORM.FORM.IDENTIFIER.HELP') }}
           </span>
         </label>
       </div>
