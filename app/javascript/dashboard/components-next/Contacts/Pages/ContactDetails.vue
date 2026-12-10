@@ -74,6 +74,10 @@ const handleFormUpdate = updatedData => {
 const updateContact = async () => {
   try {
     const { customAttributes, ...basicContactData } = contactData.value;
+    // identifier vazio precisa ir como null (nao ''), senao colide no indice
+    // unico uniq_identifier_per_account_contact e o save quebra (RecordNotUnique)
+    const trimmedIdentifier = String(basicContactData.identifier ?? '').trim();
+    basicContactData.identifier = trimmedIdentifier || null;
     await store.dispatch('contacts/update', basicContactData);
     await store.dispatch(
       'contacts/fetchContactableInbox',

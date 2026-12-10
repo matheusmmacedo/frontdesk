@@ -202,7 +202,7 @@ export default {
         id: this.contact.id,
         name: this.name,
         email: this.email,
-        identifier: this.identifier ? this.identifier.trim() : '',
+        identifier: this.identifier && this.identifier.trim() ? this.identifier.trim() : null,
         phone_number: this.setPhoneNumber,
         additional_attributes: {
           ...this.contact.additional_attributes,

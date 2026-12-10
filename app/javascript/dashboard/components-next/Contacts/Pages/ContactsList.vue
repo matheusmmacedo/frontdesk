@@ -34,7 +34,11 @@ const selectedIdsSet = computed(() => new Set(props.selectedContactIds || []));
 
 const updateContact = async updatedData => {
   try {
-    await store.dispatch('contacts/update', updatedData);
+    // identifier vazio vai como null (nao ''): '' colide no indice unico
+    // uniq_identifier_per_account_contact e quebra o save (RecordNotUnique)
+    const trimmedIdentifier = String(updatedData.identifier ?? '').trim();
+    const payload = { ...updatedData, identifier: trimmedIdentifier || null };
+    await store.dispatch('contacts/update', payload);
     useAlert(t('CONTACTS_LAYOUT.CARD.EDIT_DETAILS_FORM.SUCCESS_MESSAGE'));
   } catch (error) {
     const i18nPrefix = 'CONTACTS_LAYOUT.CARD.EDIT_DETAILS_FORM.FORM';
