@@ -73,7 +73,7 @@ WHATSAPP_VERIFY_TOKEN=10a96bba0053fd5938bdc6712e4827f4ea3b9e7c44931c465f0d5f0d61
 PLATFORM_API_TOKEN=RKtVkDhrefSqLh5e1UQeZ7Kz
 
 # Postgres Frontdesk PROD (read-only se quiser inspeção)
-DATABASE_URL_PROD=postgresql://postgres:FfRUABvClzxlUIxywIeaPzLmeGiIqsWq@ballast.proxy.rlwy.net:42985/railway
+DATABASE_URL_PROD=postgresql://postgres:***@ballast.proxy.rlwy.net:42985/railway
 
 # System User WhatsApp Cloud API (Daniel Limeira, full read+write em ambas WABAs do BM Atend Med BH)
 META_TOKEN=EAAOFw8i5U5YBRHSZCIutGm4mpkHiZBuNr9XS71IqsQlJKQPs0FcK9KB5TCDIQPRCbCeRtfk1nCiafDjni0xNBQ2g10h50Wqv9YQtlOhkdYPsmMzaUqronCw7ZCMcsZB0XWkmv6i3JsWJ5wZADqfy49XhkhyHS3eEOmFEXCeGfvJiBVVNEkPN1hNwKraDZAMAZDZD

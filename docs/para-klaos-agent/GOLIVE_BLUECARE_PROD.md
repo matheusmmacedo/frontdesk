@@ -27,7 +27,7 @@ O maior risco não é técnico: **12 dados comerciais da Blue Care ainda não fo
 | Agent instance ANA (mesmo id DEV/PROD) | `c4ea218d-631a-45eb-a733-83409a809e1b` |
 | Supabase PROD | project `ddnwemmvsuiibgbzjpwx` |
 | Supabase DEV | project `szkzkyexagunvadzzaec` |
-| Postgres Chatwoot PROD | `postgresql://postgres:FfRUABvClzxlUIxywIeaPzLmeGiIqsWq@ballast.proxy.rlwy.net:42985/railway` |
+| Postgres Chatwoot PROD | `postgresql://postgres:***@ballast.proxy.rlwy.net:42985/railway` |
 | Campanha boleto | `0ad47dde-d9e6-4a28-b3d8-b170e5306340` |
 | Campanha cartão | `91805b50-f05f-4858-9295-99bd6d3f8d46` |
 | Klaus (Chatwoot PROD) | user id `17`, `klaus@klaos.ai` |
